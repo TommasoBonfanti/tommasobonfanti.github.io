@@ -400,6 +400,12 @@ a:focus-visible {
   width: 100%;
   height: auto;
 }
+.poster img { border: 1px solid var(--hairline); }
+.poster figcaption {
+  margin-top: 0.5rem;
+  font-size: 13px;
+  color: var(--muted);
+}
 .placeholder {
   aspect-ratio: 3 / 2;
   display: flex;
